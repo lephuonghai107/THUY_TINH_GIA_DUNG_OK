@@ -34,7 +34,9 @@ hơn 30 quốc gia, kênh đại lý + xuất khẩu khoảng 85% doanh thu.
 | `knowledge/04-viet-tiep-va-chuoi-gia-tri.md` | Việt Tiệp và kinh tế chuỗi giá trị: nguyên liệu, cullet, lò, khuôn, thành phẩm, tồn kho, kênh |
 | `knowledge/05-du-lieu-hs7013-moi-nhat.md` | HS7013 cập nhật 25/12/2026: BACI/Comtrade/hải quan Trung Quốc, giá soda ash, số chưa có |
 | `knowledge/06-bo-sung-thue-chinh-sach-soda-ash-niem-yet.md` | Bổ sung 30/12/2026: thuế HS7013, EU PPWR, chính sách Việt Nam, soda ash, niêm yết |
+| `knowledge/07-bao-cao-ben-ngoai.md` | Báo cáo bên ngoài nạp 30/12/2026: hiệp hội châu Âu/châu Á, tổ chức quốc tế, phân tích thị trường, BCTN doanh nghiệp, Mỹ/Trung Đông/thương mại |
 | `data/chi-tieu-v7.csv` | 493 chỉ tiêu trích từ v7.0: trang, phạm vi, giá trị như in, đơn vị, kỳ, nguồn trên trang, độ tin cậy |
+| `data/danh-muc-bao-cao-ben-ngoai.csv` | 78 báo cáo/tài liệu bên ngoài: nhóm, tổ chức, báo cáo, năm, URL, phạm vi, truy cập mở/paywall |
 | `docs/pham-vi-va-phuong-phap.md` | Định nghĩa phạm vi HS7013/daily-use/tableware/toàn ngành thủy tinh, cách tính tỷ trọng |
 | `docs/xung-dot-so-lieu.md` | Sổ xung đột: các hệ số lệch nhau trong v7.0 và hệ nào được dùng |
 | `docs/lo-hong-du-lieu.md` | Số còn thiếu để đạt chuẩn phát hành và nguồn cần lấy tiếp |

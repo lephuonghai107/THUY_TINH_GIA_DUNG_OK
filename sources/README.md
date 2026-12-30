@@ -18,6 +18,11 @@
 - `knowledge/06-bo-sung-thue-chinh-sach-soda-ash-niem-yet.md`: bổ sung
   30/12/2026 (thuế HS7013, EU PPWR/EC 1935/2004, chính sách Việt Nam,
   soda ash, doanh nghiệp niêm yết), mỗi số kèm URL và độ tin cậy.
+- `sources/bao-cao-ben-ngoai/` + `knowledge/07-bao-cao-ben-ngoai.md` +
+  `data/danh-muc-bao-cao-ben-ngoai.csv`: 78 báo cáo/tài liệu hiệp hội,
+  tổ chức quốc tế, phân tích thị trường và doanh nghiệp truy cập
+  30/12/2026, mỗi số kèm URL/phạm vi/độ tin cậy; số qua nguồn thứ cấp
+  hoặc snippet ghi rõ phải đối chiếu bản gốc trước phát hành.
 
 ## Thứ tự ưu tiên khi số lệch nhau
 
