@@ -37,6 +37,7 @@ hơn 30 quốc gia, kênh đại lý + xuất khẩu khoảng 85% doanh thu.
 | `knowledge/07-bao-cao-ben-ngoai.md` | Báo cáo bên ngoài nạp 30/12/2026: hiệp hội châu Âu/châu Á, tổ chức quốc tế, phân tích thị trường, BCTN doanh nghiệp, Mỹ/Trung Đông/thương mại |
 | `data/chi-tieu-v7.csv` | 493 chỉ tiêu trích từ v7.0: trang, phạm vi, giá trị như in, đơn vị, kỳ, nguồn trên trang, độ tin cậy |
 | `knowledge/08-bao-cao-ben-ngoai-dot-2.md` | Đợt 2: phân tích CTCK doanh nghiệp, nguyên liệu soda ash/cát, thương mại HS7013 chi tiết, kênh/phí sàn, công nghệ/tiêu chuẩn |
+| `knowledge/09-thi-phan-thi-truong-viet-nam.md` | Bức tranh thị phần VN ba lớp: nhập khẩu theo xuất xứ, doanh nghiệp Trung Quốc, doanh nghiệp nội địa, độ nhạy mẫu số |
 | `data/danh-muc-bao-cao-ben-ngoai.csv` | 181 báo cáo/tài liệu bên ngoài (đợt 1: 78, đợt 2: 103): nhóm, tổ chức, báo cáo, năm, URL, phạm vi, truy cập mở/paywall |
 | `docs/pham-vi-va-phuong-phap.md` | Định nghĩa phạm vi HS7013/daily-use/tableware/toàn ngành thủy tinh, cách tính tỷ trọng |
 | `docs/xung-dot-so-lieu.md` | Sổ xung đột: các hệ số lệch nhau trong v7.0 và hệ nào được dùng |
